@@ -80,21 +80,6 @@ The system was tested through multiple test cases covering:
 | Sadia Fardeen Mahmood      | 23-51456-1 |
 | Mahbuba Nasrin             | 23-54976-3 |
 
-## My Contribution (Mahbuba Nasrin)
-
-* Designed UI/Wireframes using Figma:
-
-  * Admin Dashboard
-  * User Management
-  * Payment History
-  * Booking History
-  * Feedback & Review
-* Created and documented Software Testing:
-
-  * TC-01 User Registration
-  * TC-02 User Login
-  * TC-03 Self-Assessment Result Calculation
-
 ## Conclusion
 
 MindEase Oasis aims to bridge the gap between mental health awareness and professional support by providing a secure, accessible, and user-friendly platform. The project focuses on privacy, accessibility, and effective mental health assistance through AI and expert consultation services.
